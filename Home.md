@@ -13,12 +13,15 @@
  * Commit & Push
 1. Git-flow
  * feature branch start / finish
- * release branch start / finish
+     * Naming Convention: feature/{feature-name}, _ex) feature/access-control_
+ * release branch start / finish  
+     * Naming Convention: release/{version}, _ex) release/1.2_
 1. Jenkins 빌드 및 디플로이  
  * Maven 빌드 수행: clean package cobertura:cobertura
  * WAS(JBoss)에 WAR 디플로이
  * Plug-In
      * SonarQube Plugin
+     * Cobertura Plugin
      * GitHub plugin
      * GIT plugin
      * Deploy to container Plugin
@@ -30,6 +33,11 @@
      * Java: SonarQube rule engine
      * Git: Git SCM Provider
  * Dashboard 모니터링
+     * Lines of Code
+     * Duplications
+     * Complexity
+     * Debt : 기술부채
+     * Unit Tests Coverage
 1. JBoss 
  * Application Test
 
@@ -38,4 +46,3 @@
 클라우드 서비스 신청(유료) - t3qdev
 * JIRA
 * GitHub
-
