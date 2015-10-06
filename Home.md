@@ -61,24 +61,13 @@
 1. Git-flow
  * Init Git Flow
  * feature branch start / finish
-     * Naming Convention: feature/{feature-name}, _ex) feature/access-control_
  * release branch start / finish  
-     * Naming Convention: release/{version}, _ex) release/1.2_
- * hotfix branch start / finish  
-     * Naming Convention: hotfix/{version}, _ex) hotfix/1.2.1_
 1. Jenkins  
- * Maven 빌드 수행: clean package cobertura:cobertura
- * WAS(JBoss)에 WAR 디플로이
+ * Maven Build: clean package cobertura:cobertura
+ * WAS(JBoss)에 WAR Deploy
 1. SonarQube
- * Plug-In
-     * 테스트 커버리지: Cobertura
-     * Java: SonarQube rule engine
-     * Git: Git SCM Provider
  * Dashboard 모니터링
-     * Lines of Code
-     * Duplications
-     * Complexity
-     * Debt : 기술부채
-     * Unit Tests Coverage
+     * 정적분석 결과 확인
+     * 테스트 커버리지 확인
 1. JBoss 
  * Application Test
