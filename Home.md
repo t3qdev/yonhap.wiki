@@ -16,6 +16,8 @@
      * Naming Convention: feature/{feature-name}, _ex) feature/access-control_
  * release branch start / finish  
      * Naming Convention: release/{version}, _ex) release/1.2_
+ * hotfix branch start / finish  
+     * Naming Convention: hotfix/{version}, _ex) hotfix/1.2.1_
 1. Jenkins 빌드 및 디플로이  
  * Maven 빌드 수행: clean package cobertura:cobertura
  * WAS(JBoss)에 WAR 디플로이
