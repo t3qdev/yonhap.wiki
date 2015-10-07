@@ -41,8 +41,7 @@
      * Debt : 기술부채
      * Unit Tests Coverage
 1. 개발(테스트)서버: JBoss 
- * http://192.168.0.237:8080/yna/
- * Application Test
+ * http://192.168.0.237:8080/yonhap
 
 ###개발환경 파일럿 시나리오
 1. JIRA 
@@ -70,4 +69,4 @@
      * 정적분석 결과 확인
      * 테스트 커버리지 확인
 1. JBoss 
- * Application Test
+ * http://192.168.0.237:8080/yonhap/NewsList
